@@ -6,10 +6,6 @@
 
 name: Generate GitHub Contribution Snake
 
-# ----------------------------------------------------------
-# Workflow triggers
-# ----------------------------------------------------------
-
 on:
   # Generate automatically every day at midnight UTC
   schedule:
@@ -18,29 +14,32 @@ on:
   # Allow manual execution from GitHub Actions
   workflow_dispatch:
 
-  # Regenerate when the main branch is updated
+  # Regenerate when relevant files change on main
   push:
     branches:
       - main
+    paths:
+      - "README.md"
+      - ".github/workflows/snake.yml"
 
-# ----------------------------------------------------------
+# ==========================================================
 # Workflow permissions
-# ----------------------------------------------------------
+# ==========================================================
 
 permissions:
   contents: write
 
-# ----------------------------------------------------------
+# ==========================================================
 # Prevent overlapping executions
-# ----------------------------------------------------------
+# ==========================================================
 
 concurrency:
   group: contribution-snake
   cancel-in-progress: true
 
-# ----------------------------------------------------------
+# ==========================================================
 # Jobs
-# ----------------------------------------------------------
+# ==========================================================
 
 jobs:
   generate:
@@ -50,25 +49,24 @@ jobs:
     timeout-minutes: 10
 
     steps:
-
       # Step 1: Generate contribution snake animations
       - name: Generate GitHub Contribution Snake
-
         uses: Platane/snk/svg-only@v3
 
         with:
           github_user_name: akrikkan
-
           github_token: ${{ secrets.GITHUB_TOKEN }}
 
           outputs: |
             dist/github-contribution-grid-snake.svg
             dist/github-contribution-grid-snake-dark.svg?palette=github-dark
 
-      # Step 2: Verify generated files
+      # Step 2: Verify generated SVG files
       - name: Verify generated SVG files
-
+        shell: bash
         run: |
+          set -euo pipefail
+
           echo "Checking generated contribution files..."
 
           test -s dist/github-contribution-grid-snake.svg
@@ -76,10 +74,9 @@ jobs:
 
           echo "Both SVG files generated successfully."
 
-      # Step 3: Publish generated animations
+      # Step 3: Publish generated animations to output branch
       - name: Deploy animations to output branch
-
-        uses: crazy-max/ghaction-github-pages@v5
+        uses: crazy-max/ghaction-github-pages@v4
 
         with:
           target_branch: output
