@@ -35,35 +35,43 @@ My hands-on experience includes working with React, Next.js, Vue.js, Node.js, Ex
 
 ## Technology Ecosystem
 
+<div align="center">
+  <img
+    src="https://raw.githubusercontent.com/akrikkan/akrikkan/main/assets/technology-marquee.gif"
+    width="100%"
+    alt="Animated technology stack showing frontend, backend, database and development tools"
+  />
+</div>
+
 ### Frontend Development
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,vue,tailwind,bootstrap,vuetify&perline=5" alt="Frontend technologies" />
+  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,vue,tailwind,bootstrap,vuetify&perline=5" alt="HTML, CSS, JavaScript, TypeScript, React, Next.js, Vue, Tailwind CSS, Bootstrap and Vuetify" />
 </p>
 
 ### Backend Development
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=nodejs,express,php,laravel,python,fastapi&perline=6" alt="Backend technologies" />
+  <img src="https://skillicons.dev/icons?i=nodejs,express,php,laravel,python,fastapi&perline=6" alt="Node.js, Express, PHP, Laravel, Python and FastAPI" />
 </p>
 
 ### Databases and ORM
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=postgres,mongodb,mysql,prisma&perline=4" alt="Databases and ORM" />
+  <img src="https://skillicons.dev/icons?i=postgres,mongodb,mysql,prisma&perline=4" alt="PostgreSQL, MongoDB, MySQL and Prisma" />
 </p>
 
 ### Development Tools
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=git,github,postman,figma&perline=4" alt="Development tools" />
+  <img src="https://skillicons.dev/icons?i=git,github,postman,figma&perline=4" alt="Git, GitHub, Postman and Figma" />
   <a href="https://stitch.withgoogle.com/" title="Google Stitch">
     <img src="https://img.shields.io/badge/Google%20Stitch-4285F4?style=for-the-badge&logo=google&logoColor=white" height="48" alt="Google Stitch" />
   </a>
   <img src="https://skillicons.dev/icons?i=vscode&perline=1" alt="Visual Studio Code" />
 </p>
 
-> GitHub README does not execute React, JavaScript, custom CSS, or Framer Motion. These technology icons are the static fallback. The separate Framer Motion component provides continuous scrolling in a deployed React/Next.js application.
+> **Animation note:** The animated GIF above works directly in this GitHub README. GitHub does not execute React, JavaScript, custom CSS, or Framer Motion inside README files. The `TechnologyMarquee.tsx` component included in this package is for a separate React/Next.js website, not for the GitHub README.
 
 ---
 
@@ -167,17 +175,14 @@ A timetable-management project using a web frontend and Python API backend. Spec
 ## Education
 
 ### University of Vocational Technology
-
 **Bachelor of Technology in Software Technology**  
 Computer Software Engineering · March 2023 – January 2027
 
 ### Kattankudy Central College (National School)
-
 **G.C.E. Advanced Level**  
 Engineering Technology
 
 ### ESOFT Metro Campus
-
 **Diplomas in Information Technology and English** · 2019
 
 ---
