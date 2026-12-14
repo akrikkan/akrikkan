@@ -43,6 +43,7 @@ I enjoy designing and developing modern web applications, building backend servi
 
 ---
 
+
 ## 🛠️ Technology Ecosystem
 
 ### Frontend Development
@@ -60,7 +61,7 @@ I enjoy designing and developing modern web applications, building backend servi
 ### Databases and ORM
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=postgres,mongodb,mysql,prisma&perline=4" alt="Database technologies" />
+  <img src="https://skillicons.dev/icons?i=postgres,mongodb,mysql,prisma&perline=4" alt="Databases and ORM" />
 </p>
 
 ### Development Tools
@@ -68,6 +69,13 @@ I enjoy designing and developing modern web applications, building backend servi
 <p align="center">
   <img src="https://skillicons.dev/icons?i=git,github,postman,figma,vscode&perline=5" alt="Development tools" />
 </p>
+
+<p align="center">
+  <a href="https://stitch.withgoogle.com/">
+    <img src="https://img.shields.io/badge/Google%20Stitch-AI%20Design-4285F4?style=for-the-badge&logo=google&logoColor=white" alt="Google Stitch" />
+  </a>
+</p>
+
 
 ---
 
