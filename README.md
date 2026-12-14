@@ -246,17 +246,17 @@ A multi-role platform designed to digitize school administration and academic wo
 
 ## 🐍 GitHub Contribution Snake
 
-\<div align="center">
+<div align="center">
 
-\<p>\<i>Every contribution is a step forward.\</i>\</p>
+<p><i>Every contribution is a step forward.</i></p>
 
-\<picture>
-&#x20; \<source media="(prefers-color-scheme: dark)" srcset="[https://raw.githubusercontent.com/akrikkan/akrikkan/output/github-contribution-grid-snake-dark.svg](https://raw.githubusercontent.com/akrikkan/akrikkan/output/github-contribution-grid-snake-dark.svg)"/>
-&#x20; \<source media="(prefers-color-scheme: light)" srcset="[https://raw.githubusercontent.com/akrikkan/akrikkan/output/github-contribution-grid-snake.svg](https://raw.githubusercontent.com/akrikkan/akrikkan/output/github-contribution-grid-snake.svg)"/>
-&#x20; \<img alt="GitHub contribution snake animation" src="[https://raw.githubusercontent.com/akrikkan/akrikkan/output/github-contribution-grid-snake.svg](https://raw.githubusercontent.com/akrikkan/akrikkan/output/github-contribution-grid-snake.svg)" width="100%"/>
-\</picture>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/akrikkan/akrikkan/output/github-contribution-grid-snake-dark.svg"/>
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/akrikkan/akrikkan/output/github-contribution-grid-snake.svg"/>
+  <img alt="GitHub contribution snake animation" src="https://raw.githubusercontent.com/akrikkan/akrikkan/output/github-contribution-grid-snake.svg" width="100%"/>
+</picture>
 
-\</div>
+</div>
 
 ---
 
