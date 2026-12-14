@@ -64,17 +64,16 @@ I enjoy designing and developing modern web applications, building backend servi
   <img src="https://skillicons.dev/icons?i=postgres,mongodb,mysql,prisma&perline=4" alt="Databases and ORM" />
 </p>
 
+
 ### Development Tools
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=git,github,postman,figma,vscode&perline=5" alt="Development tools" />
-</p>
-
-<p align="center">
+  <img src="https://skillicons.dev/icons?i=git,github,postman,figma,vscode&perline=6" alt="Git, GitHub, Postman, Figma and Visual Studio Code" />
   <a href="https://stitch.withgoogle.com/">
-    <img src="https://img.shields.io/badge/Google%20Stitch-AI%20Design-4285F4?style=for-the-badge&logo=google&logoColor=white" alt="Google Stitch" />
+    <img src="https://img.shields.io/badge/Stitch-4285F4?style=for-the-badge&logo=google&logoColor=white" alt="Google Stitch" />
   </a>
 </p>
+
 
 
 ---
