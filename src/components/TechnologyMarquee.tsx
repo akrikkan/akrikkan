@@ -1,15 +1,13 @@
+ "use client";
+
 import { motion, useReducedMotion } from "framer-motion";
 
-type Technology = {
-  name: string;
-  icon: string;
-  url?: string;
-};
+type Tech = { name: string; icon: string; href?: string };
 
-const rows: { title: string; duration: number; items: Technology[] }[] = [
+const groups: { title: string; duration: number; items: Tech[] }[] = [
   {
     title: "Frontend Development",
-    duration: 34,
+    duration: 30,
     items: [
       { name: "HTML5", icon: "https://cdn.simpleicons.org/html5/E34F26" },
       { name: "CSS3", icon: "https://cdn.simpleicons.org/css3/1572B6" },
@@ -20,11 +18,12 @@ const rows: { title: string; duration: number; items: Technology[] }[] = [
       { name: "Vue.js", icon: "https://cdn.simpleicons.org/vuedotjs/4FC08D" },
       { name: "Tailwind CSS", icon: "https://cdn.simpleicons.org/tailwindcss/06B6D4" },
       { name: "Bootstrap", icon: "https://cdn.simpleicons.org/bootstrap/7952B3" },
+      { name: "Vuetify", icon: "https://cdn.simpleicons.org/vuetify/1867C0" },
     ],
   },
   {
     title: "Backend Development",
-    duration: 38,
+    duration: 34,
     items: [
       { name: "Node.js", icon: "https://cdn.simpleicons.org/nodedotjs/5FA04E" },
       { name: "Express", icon: "https://cdn.simpleicons.org/express/FFFFFF" },
@@ -36,7 +35,7 @@ const rows: { title: string; duration: number; items: Technology[] }[] = [
   },
   {
     title: "Databases and ORM",
-    duration: 32,
+    duration: 29,
     items: [
       { name: "PostgreSQL", icon: "https://cdn.simpleicons.org/postgresql/4169E1" },
       { name: "MongoDB", icon: "https://cdn.simpleicons.org/mongodb/47A248" },
@@ -46,34 +45,31 @@ const rows: { title: string; duration: number; items: Technology[] }[] = [
   },
   {
     title: "Development Tools",
-    duration: 40,
+    duration: 32,
     items: [
       { name: "Git", icon: "https://cdn.simpleicons.org/git/F05032" },
       { name: "GitHub", icon: "https://cdn.simpleicons.org/github/FFFFFF" },
       { name: "Postman", icon: "https://cdn.simpleicons.org/postman/FF6C37" },
       { name: "Figma", icon: "https://cdn.simpleicons.org/figma/F24E1E" },
-      // Stitch is represented by a Google-branded link badge because a verified
-      // official standalone Stitch icon is not assumed to exist in Simple Icons.
-      { name: "Google Stitch", icon: "https://cdn.simpleicons.org/google/4285F4", url: "https://stitch.withgoogle.com/" },
+      // Google Stitch is linked using a Google mark; this is not claimed as its official product logo.
+      { name: "Google Stitch", icon: "https://cdn.simpleicons.org/google/4285F4", href: "https://stitch.withgoogle.com/" },
       { name: "VS Code", icon: "https://cdn.simpleicons.org/visualstudiocode/007ACC" },
     ],
   },
 ];
 
-function TechnologyCard({ item }: { item: Technology }) {
-  const content = (
-    <div className="flex h-20 min-w-24 flex-col items-center justify-center gap-2 rounded-xl border border-slate-700 bg-slate-900/90 px-4 shadow-sm">
-      <img className="h-8 w-8 object-contain" src={item.icon} alt="" loading="lazy" />
-      <span className="whitespace-nowrap text-xs font-medium text-slate-200">{item.name}</span>
+function TechCard({ tech }: { tech: Tech }) {
+  const card = (
+    <div className="flex h-24 w-28 shrink-0 flex-col items-center justify-center gap-2 rounded-xl border border-slate-700 bg-slate-900 px-3 shadow-lg">
+      <img src={tech.icon} alt="" className="h-9 w-9 object-contain" loading="lazy" />
+      <span className="text-center text-xs font-medium text-slate-200">{tech.name}</span>
     </div>
   );
 
-  return item.url ? (
-    <a href={item.url} target="_blank" rel="noreferrer" aria-label={item.name}>
-      {content}
-    </a>
+  return tech.href ? (
+    <a href={tech.href} target="_blank" rel="noreferrer" aria-label={tech.name}>{card}</a>
   ) : (
-    <div role="img" aria-label={item.name}>{content}</div>
+    <div role="group" aria-label={tech.name}>{card}</div>
   );
 }
 
@@ -81,32 +77,27 @@ export default function TechnologyMarquee() {
   const reduceMotion = useReducedMotion();
 
   return (
-    <section className="space-y-8 bg-[#0D1117] py-10 text-[#F0F6FC]" aria-label="Technology ecosystem">
-      {rows.map((row) => {
-        // Duplicate the sequence to create a seamless half-width loop.
-        const loopItems = [...row.items, ...row.items];
-
-        return (
-          <div key={row.title} className="space-y-3">
-            <h3 className="text-lg font-semibold">{row.title}</h3>
-            <div className="overflow-hidden">
-              <motion.div
-                className="flex w-max gap-4"
-                animate={reduceMotion ? undefined : { x: ["0%", "-50%"] }}
-                transition={
-                  reduceMotion
-                    ? undefined
-                    : { duration: row.duration, ease: "linear", repeat: Infinity }
-                }
-              >
-                {loopItems.map((item, index) => (
-                  <TechnologyCard key={`${row.title}-${item.name}-${index}`} item={item} />
-                ))}
-              </motion.div>
-            </div>
+    <section className="space-y-8 overflow-hidden bg-[#0D1117] py-10 text-white" aria-label="Technology ecosystem">
+      {groups.map((group) => (
+        <div key={group.title} className="space-y-3">
+          <h3 className="px-1 text-lg font-semibold tracking-wide">{group.title}</h3>
+          <div className="relative overflow-hidden">
+            <motion.div
+              className="flex w-max gap-4"
+              animate={reduceMotion ? undefined : { x: ["0%", "-50%"] }}
+              transition={reduceMotion ? undefined : {
+                duration: group.duration,
+                ease: "linear",
+                repeat: Infinity,
+              }}
+            >
+              {[...group.items, ...group.items].map((tech, index) => (
+                <TechCard key={`${group.title}-${tech.name}-${index}`} tech={tech} />
+              ))}
+            </motion.div>
           </div>
-        );
-      })}
+        </div>
+      ))}
     </section>
   );
 }
