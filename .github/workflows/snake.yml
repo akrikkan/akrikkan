@@ -7,14 +7,14 @@
 name: Generate GitHub Contribution Snake
 
 on:
-  # Generate automatically every day at midnight UTC
+  # Automatically generate every day
   schedule:
     - cron: "0 0 * * *"
 
-  # Allow manual execution from GitHub Actions
+  # Allow manual execution
   workflow_dispatch:
 
-  # Regenerate when relevant files change on main
+  # Regenerate when README or workflow changes on main
   push:
     branches:
       - main
@@ -22,24 +22,14 @@ on:
       - "README.md"
       - ".github/workflows/snake.yml"
 
-# ==========================================================
-# Workflow permissions
-# ==========================================================
-
+# Required to publish generated files to output branch
 permissions:
   contents: write
 
-# ==========================================================
-# Prevent overlapping executions
-# ==========================================================
-
+# Prevent overlapping workflow executions
 concurrency:
   group: contribution-snake
   cancel-in-progress: true
-
-# ==========================================================
-# Jobs
-# ==========================================================
 
 jobs:
   generate:
@@ -49,10 +39,9 @@ jobs:
     timeout-minutes: 10
 
     steps:
-      # Step 1: Generate contribution snake animations
+      # Generate light and dark SVG animations
       - name: Generate GitHub Contribution Snake
         uses: Platane/snk/svg-only@v3
-
         with:
           github_user_name: akrikkan
           github_token: ${{ secrets.GITHUB_TOKEN }}
@@ -61,8 +50,8 @@ jobs:
             dist/github-contribution-grid-snake.svg
             dist/github-contribution-grid-snake-dark.svg?palette=github-dark
 
-      # Step 2: Verify generated SVG files
-      - name: Verify generated SVG files
+      # Verify generated files
+      - name: Verify Generated SVG Files
         shell: bash
         run: |
           set -euo pipefail
@@ -74,14 +63,12 @@ jobs:
 
           echo "Both SVG files generated successfully."
 
-      # Step 3: Publish generated animations to output branch
-      - name: Deploy animations to output branch
+      # Publish to output branch
+      - name: Deploy Snake Animations
         uses: crazy-max/ghaction-github-pages@v4
-
         with:
           target_branch: output
           build_dir: dist
           commit_message: "Update GitHub contribution snake"
-
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
