@@ -69,7 +69,6 @@ My hands-on experience includes working with React, Next.js, Vue.js, Node.js, Ex
   <img src="https://skillicons.dev/icons?i=vscode&perline=1" alt="Visual Studio Code" />
 </p>
 
-> **Animation note:** The animated GIF above works directly in this GitHub README. GitHub does not execute React, JavaScript, custom CSS, or Framer Motion inside README files. The `TechnologyMarquee.tsx` component included in this package is for a separate React/Next.js website, not for the GitHub README.
 
 ---
 
