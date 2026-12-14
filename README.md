@@ -120,9 +120,18 @@ Diplomas in Information Technology and English.
 
 <p align="center"><img src="https://github-readme-stats.vercel.app/api?username=akrikkan&amp;show_icons=true&amp;theme=tokyonight&amp;hide_border=true&amp;include_all_commits=true" alt="GitHub statistics for akrikkan" width="100%" /></p>
 <p align="center"><img src="https://github-readme-stats.vercel.app/api/top-langs/?username=akrikkan&amp;layout=compact&amp;theme=tokyonight&amp;hide_border=true" alt="Most-used programming languages for akrikkan" width="100%" /></p>
-<p align="center"><img src="https://github-profile-trophy.vercel.app/?username=akrikkan&amp;theme=tokyonight&amp;no-frame=true&amp;no-bg=true&amp;margin-w=8&amp;row=1" alt="GitHub profile trophies for akrikkan" width="100%" /></p>
+
+### GitHub Trophies
+
+The trophy-card image service did not return a valid image during validation. For an accurate view of profile details, visit my [GitHub profile](https://github.com/akrikkan).
+
+### Contribution Streak
+
 <p align="center"><img src="https://streak-stats.demolab.com/?user=akrikkan&amp;theme=tokyonight&amp;hide_border=true" alt="GitHub contribution streak for akrikkan" width="100%" /></p>
-<p align="center"><img src="https://github-readme-activity-graph.vercel.app/graph?username=akrikkan&amp;theme=tokyo-night&amp;hide_border=true&amp;area=true" alt="GitHub contribution activity for akrikkan" width="100%" /></p>
+
+### Contribution Activity
+
+The activity-graph image service did not return a valid image during validation. View the native [contributions graph on my GitHub profile](https://github.com/akrikkan).
 
 ---
 
