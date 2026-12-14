@@ -1,77 +1,65 @@
-
 <div align="center">
 
 # Abdul Kaiyoom Rikkan
 
 ### Software Engineer | Full Stack Developer
 
-<img src="https://readme-typing-svg.demolab.com/?font=JetBrains+Mono&weight=600&size=22&duration=3000&pause=900&color=7AA2F7&center=true&vCenter=true&width=600&lines=Software+Engineer;Full+Stack+Developer;Building+Modern+Web+Applications;Frontend+%26+Backend+Engineering" alt="Software Engineer | Full Stack Developer" />
+<img src="https://readme-typing-svg.demolab.com/?font=JetBrains+Mono&weight=600&size=22&duration=3000&pause=900&color=7AA2F7&center=true&vCenter=true&width=650&lines=Software+Engineer;Full+Stack+Developer;Frontend+%26+Backend+Engineer;Building+Modern+Web+Applications;Turning+Ideas+Into+Digital+Solutions" alt="Typing introduction" />
 
 <p>
-  Turning ideas into reliable digital solutions, from interface to database.
+  <strong>Building meaningful digital experiences through clean code and modern technologies.</strong>
 </p>
 
 <p>
   <a href="https://github.com/akrikkan">
-    <img src="https://img.shields.io/badge/GitHub-akrikkan-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+    <img src="https://img.shields.io/badge/GitHub-akrikkan-181717?style=for-the-badge&logo=github" alt="GitHub" />
   </a>
   <a href="https://www.linkedin.com/in/rikkan-ak">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin" alt="LinkedIn" />
   </a>
   <a href="mailto:mohammedrifkan10@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+    <img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail" alt="Email" />
   </a>
 </p>
 
-<img src="https://komarev.com/ghpvc/?username=akrikkan&style=flat-square&color=7aa2f7&label=PROFILE+VIEWS" alt="Profile views" />
+<img src="https://komarev.com/ghpvc/?username=akrikkan&style=for-the-badge&color=7AA2F7&label=PROFILE+VIEWS" alt="Profile views" />
 
 </div>
 
 ---
 
-## About Me
+## 👨‍💻 About Me
 
-I'm a full stack developer from **Batticaloa, Sri Lanka**, currently pursuing a **Bachelor of Technology in Software Technology** at the **University of Vocational Technology**.
+I'm a Full Stack Developer from **Batticaloa, Sri Lanka**, pursuing a **Bachelor of Technology in Software Technology** at the University of Vocational Technology.
 
-I work across frontend development, backend engineering, REST API development, and database management. I enjoy building responsive applications, developing practical software solutions, and continuously improving my engineering skills.
+I enjoy designing and developing modern web applications, building backend services, integrating REST APIs, and managing databases. My goal is to create reliable, scalable, and user-friendly software solutions.
 
-- **Location:** Batticaloa, Sri Lanka
-- **Education:** B.Tech in Software Technology
-- **Interests:** Full Stack Development, Software Engineering, AI-assisted Development
-- **Focus:** Building reliable and maintainable web applications
+- 🎓 B.Tech in Software Technology
+- 🌍 Based in Batticaloa, Sri Lanka
+- 💻 Interested in Full Stack Development and Software Engineering
+- 🚀 Building practical applications with modern technologies
+- 🤝 Interested in collaboration and software engineering opportunities
 
 ---
 
-## Technology Ecosystem
+## 🛠️ Technology Ecosystem
 
-### Frontend Engineering
+### Frontend Development
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,vue,tailwind,bootstrap,vuetify&perline=5" alt="Frontend technologies" />
 </p>
 
-<p align="center">
-  <sub>HTML5 · CSS3 · JavaScript · TypeScript · React · Next.js · Vue.js · Tailwind CSS · Bootstrap · Vuetify</sub>
-</p>
-
-### Backend Engineering
+### Backend Development
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=nodejs,express,php,laravel,py,fastapi&perline=5" alt="Backend technologies" />
-</p>
-
-<p align="center">
-  <sub>Node.js · Express.js · PHP · Laravel · Python · FastAPI</sub>
+  <img src="https://skillicons.dev/icons?i=nodejs,express,php,laravel,python,fastapi&perline=6" alt="Backend technologies" />
 </p>
 
 ### Databases and ORM
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=postgres,mongodb,mysql,prisma&perline=5" alt="Database technologies" />
-</p>
-
-<p align="center">
-  <sub>PostgreSQL · MongoDB · MySQL · Prisma ORM</sub>
+  <img src="https://skillicons.dev/icons?i=postgres,mongodb,mysql,prisma&perline=4" alt="Database technologies" />
 </p>
 
 ### Development Tools
@@ -80,29 +68,28 @@ I work across frontend development, backend engineering, REST API development, a
   <img src="https://skillicons.dev/icons?i=git,github,postman,figma,vscode&perline=5" alt="Development tools" />
 </p>
 
-<p align="center">
-  <sub>Git · GitHub · Postman · Figma · Visual Studio Code</sub>
-</p>
+---
+
+## 🧠 Engineering Knowledge
+
+| Area | Skills |
+|---|---|
+| Authentication | JWT, Role-Based Access Control (RBAC) |
+| API Development | RESTful APIs, API Integration |
+| Database | Relational Database Design, MongoDB, PostgreSQL |
+| Frontend Architecture | Responsive UI, Component-Based Architecture |
+| Software Quality | Debugging, Testing, Problem Solving |
+| Version Control | Git, GitHub |
 
 ---
 
-## Engineering Knowledge
+## 🚀 Featured Projects
 
-- **Authentication and Security:** JWT Authentication, Role-Based Access Control (RBAC)
-- **API Engineering:** RESTful API Development and API Integration
-- **Database Engineering:** Database Design, Data Management and ORM
-- **Frontend Architecture:** Responsive Design and Component-Based Architecture
-- **Software Quality:** Debugging, Testing and Problem Solving
-
----
-
-## Featured Projects
-
-### 1. LifeLine – Blood Donation & Blood Bank Management System
+### 01. LifeLine – Blood Donation & Blood Bank Management System
 
 A full stack platform designed to connect blood donors, blood banks, and people who need blood.
 
-**Key Features:**
+**Key Features**
 - Donor and blood bank management
 - Blood inventory management
 - Donation campaign management
@@ -110,7 +97,7 @@ A full stack platform designed to connect blood donors, blood banks, and people 
 - Messaging and notifications
 - Administrative management
 
-**Technology Stack:**
+**Technology Stack**
 
 `Next.js` `React.js` `TypeScript` `Tailwind CSS` `Node.js` `Express.js` `MongoDB`
 
@@ -118,21 +105,21 @@ A full stack platform designed to connect blood donors, blood banks, and people 
 
 ---
 
-### 2. Smart School Management System
+### 02. Smart School Management System
 
-A web-based platform designed to digitize school administration, academic activities, and communication between administrators, teachers, students, and parents.
+A web-based platform designed to digitize school administration and academic activities for administrators, teachers, students, and parents.
 
-**Key Features:**
-- Multi-role authentication and role-based access control
-- Separate dashboards for administrators, teachers, students, and parents
+**Key Features**
+- Multi-role authentication and authorization
+- Role-based access control
 - Student and teacher management
-- Student attendance management
+- Attendance management
 - Assignment management with PDF support
-- Class and examination timetable management
+- Timetable management
 - School news and announcements
 - Administrative dashboards and reports
 
-**Technology Stack:**
+**Technology Stack**
 
 `Next.js` `React.js` `TypeScript` `Tailwind CSS` `Node.js` `Express.js` `PostgreSQL` `Prisma ORM`
 
@@ -140,24 +127,24 @@ A web-based platform designed to digitize school administration, academic activi
 
 ---
 
-### 3. SmartSchedule AI – Smart Timetable Scheduling System
+### 03. SmartSchedule AI – Smart Timetable Scheduling System
 
 A timetable management project focused on simplifying timetable administration and scheduling workflows.
 
-**Key Features:**
+**Key Features**
 - Timetable management
 - Administrative management
 - Authentication and authorization
 - Backend API services
 - Scheduling functionality
 
-**Technology Stack:**
+**Technology Stack**
 
 `Next.js` `Python` `FastAPI` `MongoDB`
 
 ---
 
-## Professional Experience
+## 💼 Professional Experience
 
 ### Software Engineer Intern
 **AIO-IT Solutions (Pvt) Ltd.**
@@ -187,7 +174,7 @@ A timetable management project focused on simplifying timetable administration a
 
 ---
 
-## Education
+## 🎓 Education
 
 **University of Vocational Technology**
 
@@ -201,44 +188,68 @@ Diplomas in Information Technology and English.
 
 ---
 
-## GitHub Analytics
+## 📊 GitHub Analytics
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=akrikkan&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub statistics" width="100%" />
+<a href="https://github.com/akrikkan">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=akrikkan&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub statistics" />
+</a>
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=akrikkan&layout=compact&theme=tokyonight&hide_border=true" alt="Most used programming languages" width="100%" />
+<a href="https://github.com/akrikkan">
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=akrikkan&layout=compact&theme=tokyonight&hide_border=true" alt="Top programming languages" />
+</a>
 
-<img src="https://streak-stats.demolab.com/?user=akrikkan&theme=tokyonight&hide_border=true" alt="GitHub contribution streak" width="100%" />
+<br />
+
+<img src="https://streak-stats.demolab.com/?user=akrikkan&theme=tokyonight&hide_border=true" width="100%" alt="GitHub contribution streak" />
 
 </div>
 
 ---
 
-## Contribution Snake
+## 🐍 Contribution Snake
 
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/akrikkan/akrikkan/output/github-contribution-grid-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/akrikkan/akrikkan/output/github-contribution-grid-snake.svg" />
-  <img src="https://raw.githubusercontent.com/akrikkan/akrikkan/output/github-contribution-grid-snake.svg" alt="GitHub contribution snake animation" width="100%" />
+  <source
+    media="(prefers-color-scheme: dark)"
+    srcset="https://raw.githubusercontent.com/akrikkan/akrikkan/output/github-contribution-grid-snake-dark.svg"
+  />
+  <source
+    media="(prefers-color-scheme: light)"
+    srcset="https://raw.githubusercontent.com/akrikkan/akrikkan/output/github-contribution-grid-snake.svg"
+  />
+  <img
+    alt="GitHub contribution snake animation"
+    src="https://raw.githubusercontent.com/akrikkan/akrikkan/output/github-contribution-grid-snake.svg"
+    width="100%"
+  />
 </picture>
 
 </div>
 
 ---
 
-## Let's Connect
+## 🤝 Let's Connect
 
-I'm open to connecting with developers, collaborating on software projects, and exploring software engineering opportunities.
-
-<p align="center">
-  <a href="https://github.com/akrikkan">GitHub</a> ·
-  <a href="https://www.linkedin.com/in/rikkan-ak">LinkedIn</a> ·
-  <a href="mailto:mohammedrifkan10@gmail.com">Email</a>
-</p>
+I'm interested in connecting with developers, collaborating on software projects, and exploring software engineering opportunities.
 
 <div align="center">
-  <sub>Build thoughtfully. Keep learning. Keep creating.</sub>
+
+<a href="https://github.com/akrikkan">
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+</a>
+<a href="https://www.linkedin.com/in/rikkan-ak">
+  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+</a>
+<a href="mailto:mohammedrifkan10@gmail.com">
+  <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+</a>
+
+<br />
+
+**Build thoughtfully. Keep learning. Keep creating.**
+
 </div>
