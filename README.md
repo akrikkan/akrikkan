@@ -2,184 +2,275 @@
 
 # Abdul Kaiyoom Rikkan
 
-**Software Engineer | Full Stack Developer**
+### Software Engineer | Full Stack Developer
 
-<img src="assets/typing.svg" width="640" alt="Software Engineer and Full Stack Developer working with React, Next.js, Vue.js, Node.js, Laravel and FastAPI" />
+<img src="https://readme-typing-svg.demolab.com/?font=JetBrains+Mono&weight=600&size=22&duration=3000&pause=900&color=58A6FF&center=true&vCenter=true&width=720&lines=Software+Engineer;Full+Stack+Developer;Frontend+%26+Backend+Engineer;Building+Modern+Web+Applications" alt="Software engineering introduction" />
 
-Turning real-world requirements into reliable, secure and user-friendly software.
+<p><strong>Building reliable, user-focused applications with modern web technologies.</strong></p>
 
-<a href="https://github.com/akrikkan"><img src="https://img.shields.io/badge/GitHub-akrikkan-161B22?style=flat-square&logo=github&logoColor=white" alt="GitHub profile" /></a>
-<a href="https://www.linkedin.com/in/rikkan-ak"><img src="https://img.shields.io/badge/LinkedIn-rikkan--ak-58A6FF?style=flat-square" alt="LinkedIn profile" /></a>
-<a href="mailto:mohammedrifkan10@gmail.com"><img src="https://img.shields.io/badge/Email-Contact_me-8B5CF6?style=flat-square&logo=gmail&logoColor=white" alt="Email Rikkan" /></a>
-<img src="https://komarev.com/ghpvc/?username=akrikkan&style=flat-square&color=30363D&label=Profile+views" alt="Profile view count" />
+<p>
+  <a href="https://github.com/akrikkan"><img src="https://img.shields.io/badge/GitHub-akrikkan-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub profile" /></a>
+  <a href="https://www.linkedin.com/in/rikkan-ak"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn profile" /></a>
+  <a href="mailto:mohammedrifkan10@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+</p>
+
+<img src="https://komarev.com/ghpvc/?username=akrikkan&style=for-the-badge&color=58A6FF&label=PROFILE+VIEWS" alt="Profile views" />
 
 </div>
 
-## About me
+---
 
-I’m a software engineer from Batticaloa, Sri Lanka, studying for a B.Tech in Software Technology at the University of Vocational Technology.
+## About Me
 
-Through internships and project work I’ve built web applications across the stack: interfaces in React, Next.js and Vue.js, services in Node.js and Laravel, REST API integration, and data in PostgreSQL and MongoDB. I care about maintainable code and careful debugging, and I’m always learning.
+I am a Software Engineer with an academic background in Software Technology and practical experience across frontend development, backend engineering, API integration, database management, and IT support. I enjoy translating real-world requirements into maintainable, secure, and user-friendly applications.
 
-I’m open to software engineering opportunities and technical collaboration.
+My hands-on experience includes working with React, Next.js, Vue.js, Node.js, Express.js, Laravel, Python, PostgreSQL, and MongoDB. Through internships and project work, I have developed practical knowledge of authentication, role-based access control, database operations, debugging, and collaborative software development.
 
-## Technology ecosystem
+- **Location:** Batticaloa, Eastern Province, Sri Lanka
+- **Education:** B.Tech in Software Technology, University of Vocational Technology
+- **Focus:** Full-stack development, backend engineering, API development, and database design
+- **Approach:** Maintainable code, practical problem-solving, continuous learning, and collaboration
 
-### Frontend development
+---
 
-<img src="assets/tech-frontend.svg" width="100%" alt="HTML5, CSS3, JavaScript, TypeScript, React, Next.js, Vue.js, Tailwind CSS, Bootstrap, Vuetify" />
+## Technology Ecosystem
 
-### Backend development
+### Frontend Development
 
-<img src="assets/tech-backend.svg" width="100%" alt="Node.js, Express.js, PHP, Laravel, Python, FastAPI" />
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,vue,tailwind,bootstrap,vuetify&perline=5" alt="Frontend technologies" />
+</p>
+
+### Backend Development
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=nodejs,express,php,laravel,python,fastapi&perline=6" alt="Backend technologies" />
+</p>
 
 ### Databases and ORM
 
-<img src="assets/tech-databases.svg" width="100%" alt="PostgreSQL, MongoDB, MySQL, Prisma" />
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=postgres,mongodb,mysql,prisma&perline=4" alt="Databases and ORM" />
+</p>
 
-### Development tools
+### Development Tools
 
-<img src="assets/tech-tools.svg" width="100%" alt="Git, GitHub, Postman, Figma, Google Stitch, Visual Studio Code" />
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=git,github,postman,figma&perline=4" alt="Development tools" />
+  <a href="https://stitch.withgoogle.com/" title="Google Stitch">
+    <img src="https://img.shields.io/badge/Google%20Stitch-4285F4?style=for-the-badge&logo=google&logoColor=white" height="48" alt="Google Stitch" />
+  </a>
+  <img src="https://skillicons.dev/icons?i=vscode&perline=1" alt="Visual Studio Code" />
+</p>
 
-<details>
-<summary>View the technology list as text</summary>
+> GitHub README does not execute React, JavaScript, custom CSS, or Framer Motion. These technology icons are the static fallback. The separate Framer Motion component provides continuous scrolling in a deployed React/Next.js application.
 
-- **Frontend:** HTML5, CSS3, JavaScript, TypeScript, React, Next.js, Vue.js, Tailwind CSS, Bootstrap, Vuetify
-- **Backend:** Node.js, Express.js, PHP, Laravel, Python, FastAPI
-- **Databases and ORM:** PostgreSQL, MongoDB, MySQL, Prisma
-- **Tools:** Git, GitHub, Postman, Figma, [Google Stitch](https://stitch.withgoogle.com/), Visual Studio Code
+---
 
-</details>
+## Engineering Knowledge
 
-## Engineering knowledge
-
-| Area | What I work with |
+| Area | Practical knowledge |
 |---|---|
-| Authentication and security | JWT authentication and role-based access control (RBAC) |
-| API development | RESTful API design and integration |
-| Database architecture | Relational and document data modelling |
-| Frontend architecture | Responsive, component-based interfaces |
-| Backend engineering | Server-side application logic and API services |
-| Software quality | Debugging, testing and troubleshooting |
-| Version control | Collaborative workflows with Git and GitHub |
+| Frontend engineering | Responsive interfaces, component-based UI, React and Next.js applications |
+| Backend engineering | Server-side application development, Express.js and Laravel |
+| API development | RESTful API design, integration, and frontend/backend communication |
+| Authentication and authorization | JWT-based authentication and role-based access control (RBAC) |
+| Database engineering | Relational database concepts, PostgreSQL, MongoDB, MySQL, and Prisma ORM |
+| Software quality | Debugging, troubleshooting, application testing, and problem-solving |
+| Collaboration | Git, GitHub, design collaboration, and development workflows |
 
-## Featured projects
+---
 
-### LifeLine: blood donation and blood bank management
+## Featured Projects
 
-A full stack platform connecting donors, blood banks and people who need blood.
+### 01 · LifeLine — Blood Donation & Blood Bank Management System
 
-- Accounts with blood type details, and separate user and administrator access
-- Blood bank records, stock inventory and nearby blood bank discovery on a map
-- Donation camp scheduling and registration
-- Conversations, notifications and feedback with administrator replies
+A full-stack platform focused on connecting blood donors, blood banks, and people seeking blood-related assistance.
 
-`Next.js` `React` `TypeScript` `Tailwind CSS` `Node.js` `Express.js` `MongoDB`
+**Project areas**
+- Donor and blood bank management
+- Blood inventory management
+- Donation campaign management
+- Location-based blood bank discovery
+- Messaging and notifications
+- Administrative functionality
 
-<a href="https://github.com/akrikkan/lifeline-blood-bank-system"><img src="https://github-stats-extended.vercel.app/api/pin/?username=akrikkan&repo=lifeline-blood-bank-system&bg_color=0D1117&title_color=58A6FF&text_color=F0F6FC&icon_color=8B5CF6&border_color=30363D" alt="LifeLine repository" /></a>
+**Technology:** `Next.js` `React` `TypeScript` `Tailwind CSS` `Node.js` `Express.js` `MongoDB`
 
-### Smart School Management System
+[View LifeLine repository](https://github.com/akrikkan/lifeline-blood-bank-system)
 
-A platform for school administration and academic work, with admin, teacher, student and guardian roles.
+### 02 · Smart School Management System
 
-- JWT sign-in with role-based access to API routes
-- Student, teacher, class and subject management
-- Attendance, timetables, exams and results
-- Assignments with PDF attachments, submissions and grading
-- News, notices, notifications and role-based dashboards
+A school-management application intended to support administration and academic workflows for school stakeholders.
 
-`Next.js` `React` `TypeScript` `Tailwind CSS` `Node.js` `Express.js` `PostgreSQL` `Prisma`
+**Project areas**
+- Role-based application access
+- Student and teacher administration
+- Attendance and assignment workflows
+- Timetable management
+- School news and announcements
+- Administrative views and reporting
 
-<a href="https://github.com/akrikkan/kcc-school-backend"><img src="https://github-stats-extended.vercel.app/api/pin/?username=akrikkan&repo=kcc-school-backend&bg_color=0D1117&title_color=58A6FF&text_color=F0F6FC&icon_color=8B5CF6&border_color=30363D" alt="Smart School backend repository" /></a>
+**Technology:** `Next.js` `React` `TypeScript` `Tailwind CSS` `Node.js` `Express.js` `PostgreSQL` `Prisma`
 
-### SmartSchedule AI: smart timetable scheduling
+[View Smart School backend repository](https://github.com/akrikkan/kcc-school-backend)
 
-A timetable management project that simplifies administration and scheduling workflows.
+### 03 · SmartSchedule AI — Timetable Scheduling System
 
-- Timetable and administrative management
-- Authentication and authorization
-- Backend API services and scheduling functionality
+A timetable-management project using a web frontend and Python API backend. Specific AI-driven capabilities should be described only where confirmed by the project's implementation.
 
-`Next.js` `Python` `FastAPI` `MongoDB`
+**Technology:** `Next.js` `Python` `FastAPI` `MongoDB`
 
-The source code is not currently public.
+> Repository visibility and the exact public repository URL have not been confirmed. No repository link is shown here.
 
-## Professional experience
+---
 
-### Software Engineer Intern · AIO-IT Solutions (Pvt) Ltd.
+## Professional Experience
 
-October 2025 – July 2026
+### Software Engineer Intern — AIO-IT Solutions (Pvt) Ltd.
+**October 2025 – July 2026 · Sri Lanka**
 
-- Developed web application features with Vue.js and Laravel, and integrated RESTful APIs
-- Designed user interfaces and interactive prototypes in Figma
-- Debugged and collaborated within software development workflows
+- Contributed to frontend and backend web application development.
+- Developed application features using Vue.js and Laravel.
+- Worked with RESTful APIs for backend communication and integration.
+- Designed user interfaces and interactive prototypes using Figma.
+- Practised debugging, problem-solving, and collaborative development workflows.
 
-`Vue.js` `Laravel` `PHP` `JavaScript` `REST APIs` `Figma`
+**Technologies:** Vue.js, Laravel, RESTful APIs, Figma, JavaScript, PHP.
 
-### Full Stack Developer Intern · ILT Software (Pvt) Ltd.
+### Full Stack Developer Intern — ILT Software (Pvt) Ltd.
+**November 2025 – May 2026 · Sri Lanka**
 
-November 2025 – May 2026
+- Developed responsive interfaces using React.js, Next.js, TypeScript, and Tailwind CSS.
+- Contributed to frontend and backend application development.
+- Integrated RESTful APIs between application layers.
+- Worked with PostgreSQL and MongoDB.
+- Worked with JWT-based authentication mechanisms.
+- Used Git and GitHub for version control and team collaboration.
+- Performed debugging, troubleshooting, and application testing.
 
-- Built responsive interfaces with React, Next.js, TypeScript and Tailwind CSS
-- Contributed to Node.js and Express.js services backed by PostgreSQL and MongoDB
-- Worked with JWT authentication, testing, debugging and team-based Git workflows
+**Technologies:** React.js, Next.js, TypeScript, JavaScript, Tailwind CSS, Node.js, Express.js, PostgreSQL, MongoDB, JWT, Git, GitHub.
 
-`React` `Next.js` `TypeScript` `Node.js` `Express.js` `PostgreSQL` `MongoDB` `JWT` `Git`
+### Information Technology Analyst Intern — Teaching Hospital at Batticaloa
+**July 2024 – November 2024 · Batticaloa District, Sri Lanka**
 
-### Information Technology Analyst Intern · Teaching Hospital at Batticaloa
+- Assisted with IT infrastructure management and maintenance.
+- Supported software troubleshooting and system analysis.
+- Assisted with data security and network maintenance.
+- Provided technical support for hospital IT systems.
+- Developed practical knowledge of IT operations and problem-solving.
 
-July 2024 – November 2024
+> The internship dates above reproduce the dates in the supplied CV. The AIO-IT Solutions and ILT Software periods overlap; the dates have not been altered.
 
-- Assisted with IT infrastructure and network maintenance
-- Supported software troubleshooting, system analysis and data security
-- Provided technical support for hospital IT systems
+---
 
 ## Education
 
-| Institution | Qualification | Period |
-|---|---|---|
-| University of Vocational Technology | B.Tech in Software Technology (Computer Software Engineering) | March 2023 – January 2027 |
-| Kattankudy Central College (National School) | G.C.E. Advanced Level, Engineering Technology | 2007 – 2022 |
-| ESOFT Metro Campus | Diplomas in Information Technology and English | 2019 |
+### University of Vocational Technology
+
+**Bachelor of Technology in Software Technology**  
+Computer Software Engineering · March 2023 – January 2027
+
+### Kattankudy Central College (National School)
+
+**G.C.E. Advanced Level**  
+Engineering Technology
+
+### ESOFT Metro Campus
+
+**Diplomas in Information Technology and English** · 2019
+
+---
 
 ## Languages
 
-Tamil (native or bilingual), English (professional working) and Sinhala (professional working).
+- **Tamil:** Native or bilingual proficiency
+- **English:** Professional working proficiency
+- **Sinhala:** Professional working proficiency
 
-## GitHub analytics
+---
+
+## GitHub Analytics
 
 <div align="center">
-
-<img src="https://github-stats-extended.vercel.app/api?username=akrikkan&show_icons=true&bg_color=0D1117&title_color=58A6FF&text_color=F0F6FC&icon_color=8B5CF6&border_color=30363D" width="49%" alt="GitHub statistics for akrikkan" />
-<img src="https://github-stats-extended.vercel.app/api/top-langs/?username=akrikkan&layout=compact&bg_color=0D1117&title_color=58A6FF&text_color=F0F6FC&border_color=30363D" width="40%" alt="Most used programming languages" />
-
-<img src="https://streak-stats.demolab.com/?user=akrikkan&background=0D1117&border=30363D&ring=58A6FF&fire=8B5CF6&currStreakLabel=58A6FF&currStreakNum=F0F6FC&sideNums=F0F6FC&sideLabels=F0F6FC&dates=8B949E" width="100%" alt="GitHub contribution streak" />
-
-<img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=akrikkan&bg_color=0D1117&color=F0F6FC&line=58A6FF&point=8B5CF6&area=true&hide_border=true" width="100%" alt="GitHub contribution activity graph" />
-
+  <a href="https://github.com/akrikkan">
+    <img height="180" src="https://github-readme-stats.vercel.app/api?username=akrikkan&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub profile statistics" />
+  </a>
+  <a href="https://github.com/akrikkan">
+    <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=akrikkan&layout=compact&theme=tokyonight&hide_border=true" alt="Most used programming languages" />
+  </a>
+  <br />
+  <img src="https://streak-stats.demolab.com/?user=akrikkan&theme=tokyonight&hide_border=true" width="100%" alt="GitHub contribution streak" />
 </div>
 
-## Contribution snake
+---
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/akrikkan/akrikkan/output/github-contribution-grid-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/akrikkan/akrikkan/output/github-contribution-grid-snake.svg" />
-  <img src="https://raw.githubusercontent.com/akrikkan/akrikkan/output/github-contribution-grid-snake.svg" width="100%" alt="Animated snake moving across my GitHub contribution grid" />
-</picture>
-
-## Currently exploring
-
-- Full stack application architecture and modern frontend engineering
-- Scalable REST APIs and database design
-- Secure authentication and authorization
-- AI-assisted software development
-
-## Let’s connect
-
-I’m glad to hear from developers and recruiters: [GitHub](https://github.com/akrikkan) · [LinkedIn](https://www.linkedin.com/in/rikkan-ak) · [Email](mailto:mohammedrifkan10@gmail.com)
+## GitHub Achievements
 
 <div align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=akrikkan&theme=tokyonight&no-frame=true&no-bg=true&row=1&column=6" width="100%" alt="GitHub profile trophies" />
+</div>
 
-**Build thoughtfully. Keep learning. Keep creating.**
+---
 
+## Contribution Activity
+
+<div align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=akrikkan&theme=tokyo-night&hide_border=true&area=true" width="100%" alt="GitHub contribution activity graph" />
+</div>
+
+---
+
+## Featured Repositories
+
+<div align="center">
+  <a href="https://github.com/akrikkan/lifeline-blood-bank-system">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=akrikkan&repo=lifeline-blood-bank-system&theme=tokyonight&hide_border=true" width="48%" alt="LifeLine repository card" />
+  </a>
+  <a href="https://github.com/akrikkan/kcc-school-backend">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=akrikkan&repo=kcc-school-backend&theme=tokyonight&hide_border=true" width="48%" alt="Smart School backend repository card" />
+  </a>
+</div>
+
+---
+
+## Contribution Snake
+
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/akrikkan/akrikkan/output/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/akrikkan/akrikkan/output/github-contribution-grid-snake.svg" />
+    <img src="https://raw.githubusercontent.com/akrikkan/akrikkan/output/github-contribution-grid-snake.svg" width="100%" alt="Animated GitHub contribution snake" />
+  </picture>
+</div>
+
+---
+
+## Currently Exploring
+
+- Full-stack application architecture
+- Scalable REST API development
+- Database design and optimization
+- AI-assisted software development
+- Modern frontend engineering
+- Secure authentication and authorization
+
+---
+
+## Let's Connect
+
+I welcome opportunities to connect with software engineers, developers, recruiters, and technology professionals to exchange knowledge, collaborate on meaningful projects, and explore software engineering opportunities.
+
+<div align="center">
+  <a href="https://github.com/akrikkan">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  </a>
+  <a href="https://www.linkedin.com/in/rikkan-ak">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="mailto:mohammedrifkan10@gmail.com">
+    <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+  </a>
+  <br /><br />
+  **Build thoughtfully. Keep learning. Keep creating.**
 </div>
