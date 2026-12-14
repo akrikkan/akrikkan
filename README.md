@@ -65,9 +65,7 @@ My hands-on experience includes working with React, Next.js, Vue.js, Node.js, Ex
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=git,github,postman,figma&perline=4" alt="Git, GitHub, Postman and Figma" />
-  <a href="https://stitch.withgoogle.com/" title="Google Stitch">
-    <img src="https://img.shields.io/badge/Google%20Stitch-4285F4?style=for-the-badge&logo=google&logoColor=white" height="48" alt="Google Stitch" />
-  </a>
+  
   <img src="https://skillicons.dev/icons?i=vscode&perline=1" alt="Visual Studio Code" />
 </p>
 
