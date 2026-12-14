@@ -120,22 +120,11 @@ Diplomas in Information Technology and English.
 
 <p align="center"><img src="https://github-readme-stats.vercel.app/api?username=akrikkan&amp;show_icons=true&amp;theme=tokyonight&amp;hide_border=true&amp;include_all_commits=true" alt="GitHub statistics for akrikkan" width="100%" /></p>
 <p align="center"><img src="https://github-readme-stats.vercel.app/api/top-langs/?username=akrikkan&amp;layout=compact&amp;theme=tokyonight&amp;hide_border=true" alt="Most-used programming languages for akrikkan" width="100%" /></p>
-
-### GitHub Trophies
-
-The trophy-card image service did not return a valid image during validation. For an accurate view of profile details, visit my [GitHub profile](https://github.com/akrikkan).
-
-### Contribution Streak
-
 <p align="center"><img src="https://streak-stats.demolab.com/?user=akrikkan&amp;theme=tokyonight&amp;hide_border=true" alt="GitHub contribution streak for akrikkan" width="100%" /></p>
-
-### Contribution Activity
-
-The activity-graph image service did not return a valid image during validation. View the native [contributions graph on my GitHub profile](https://github.com/akrikkan).
 
 ---
 
-## GitHub Contribution Snake
+## Contribution Snake
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/akrikkan/akrikkan/output/github-contribution-grid-snake-dark.svg" />
